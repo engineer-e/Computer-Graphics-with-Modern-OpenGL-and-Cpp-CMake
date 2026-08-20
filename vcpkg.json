@@ -1,0 +1,14 @@
+{
+    "name": "computer-graphics-modern-opengl",
+    "version-string": "1.0.0",
+    "description": "Modern OpenGL computer graphics project using CMake and vcpkg",
+
+    "dependencies": [
+        "glew",
+        "glfw3",
+        "glm",
+        "assimp",
+        "stb",
+        "imgui"
+    ]
+}
